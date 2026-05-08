@@ -1,0 +1,21 @@
+{
+  "name": "content",
+  "displayName": "Betty — Notes",
+  "private": true,
+  "type": "module",
+  "agent-native": {
+    "template": "content",
+    "mountPath": "/content"
+  },
+  "scripts": {
+    "dev": "agent-native dev",
+    "build": "agent-native build",
+    "start": "agent-native start",
+    "typecheck": "agent-native typecheck",
+    "action": "agent-native action"
+  },
+  "dependencies": {
+    "@agent-native/core": "workspace:*",
+    "@ai-os/shared": "workspace:*"
+  }
+}

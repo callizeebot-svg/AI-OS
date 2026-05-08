@@ -1,0 +1,22 @@
+{
+  "name": "dispatch",
+  "displayName": "Betty — Mission Control",
+  "private": true,
+  "type": "module",
+  "agent-native": {
+    "template": "dispatch",
+    "mountPath": "/dispatch"
+  },
+  "scripts": {
+    "dev": "agent-native dev",
+    "build": "agent-native build",
+    "start": "agent-native start",
+    "typecheck": "agent-native typecheck",
+    "action": "agent-native action"
+  },
+  "dependencies": {
+    "@agent-native/core": "workspace:*",
+    "@agent-native/dispatch": "workspace:*",
+    "@ai-os/shared": "workspace:*"
+  }
+}

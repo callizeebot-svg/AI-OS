@@ -1,219 +1,111 @@
-# Agent-Native
+# AI-OS — Betty's Operating Brain
 
-### Agentic applications you own.
+> Agentic apps you own. Built on the [Agent-Native](https://github.com/BuilderIO/agent-native) framework.
 
-Don't choose between structured user flows and autonomous agents. Every Agent-Native app is both.
+AI-OS is Callistus's personal AI operating system — a suite of agentic apps that work together as Betty's brain. Every app has both a full UI and an AI agent that share the same database and state. Click it or ask for it — either way works.
 
-## Agents and UIs — Fully Connected
+## Apps
 
-The agent and the UI are equal citizens of the same system. Every action works both ways — click it or ask for it.
-
-![Agents and UIs fully connected](https://cdn.builder.io/api/v1/file/assets%2FYJIGb4i01jvw0SRdL5Bt%2Fadc1e9e9368e4a8cb1b4dbb5aae5aaa2)
-
-- **Everything syncs** — Agent and UI share one database and one state. Changes from either side show up instantly on the other.
-- **Context-aware** — The agent knows what you're looking at. Select text, hit Cmd+I, and tell it what to do.
-- **Per-user workspace** — Skills, memory, instructions, sub-agents, and MCP servers — SQL-backed, customizable per user. Claude-Code-level flexibility, SaaS-grade economics.
-- **Agents call agents** — Tag another agent from any app. They discover each other over A2A and take action across your stack.
-- **Apps that improve themselves** — Your apps get better on their own. The agent can add features, fix bugs, and refine the UI over time.
-- **Any database, any host** — Any SQL database Drizzle supports. Any hosting target Nitro supports. No lock-in.
-- **Any AI agent** — Claude Code, Codex, Gemini CLI, OpenCode, or Builder.io. Use whichever agent you prefer.
-
-## Templates
-
-Start from a complete, production-grade SaaS app — cloneable, not scaffolded. Each one replaces tools you're paying for, except you own everything and can customize it however you want. Not demos; products.
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-**Mail**
-
-<a href="https://agent-native.com/templates/mail"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F6f49a81c404d4242b33317491eac7575?format=webp&width=800" alt="Mail template" width="100%" /></a>
-
-**Agent-Native Mail, Superhuman**
-
-Superhuman-style email client with keyboard shortcuts, AI triage, and a fully customizable inbox you own.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Calendar**
-
-<a href="https://agent-native.com/templates/calendar"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2Ffb6c3b483ca24ab3b6c3a758aeceef4c?format=webp&width=800" alt="Calendar template" width="100%" /></a>
-
-**Agent-Native Google Calendar, Calendly**
-
-Manage events, sync with Google Calendar, and share a public booking page with AI scheduling.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Content**
-
-<a href="https://agent-native.com/templates/content"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F89bcfc6106304bfbaf8ec8a7ccd721eb?format=webp&width=800" alt="Content template" width="100%" /></a>
-
-**Agent-Native Notion, Google Docs**
-
-Write and organize content with an agent that knows your brand and publishing workflow.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-**Slides**
-
-<a href="https://agent-native.com/templates/slides"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F2c09b451d40c4a74a89a38d69170c2d8?format=webp&width=800" alt="Slides template" width="100%" /></a>
-
-**Agent-Native Google Slides, Pitch**
-
-Generate and edit React-based presentations via prompt or point-and-click.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Video**
-
-<a href="https://agent-native.com/templates/video"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F6b8bfcc18a1d4c47a491da3b2d4148a4?format=webp&width=800" alt="Video template" width="100%" /></a>
-
-**Agent-Native video editing**
-
-Create and edit Remotion video compositions with agent assistance.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Analytics**
-
-<a href="https://agent-native.com/templates/analytics"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F4933a80cc3134d7e874631f688be828a?format=webp&width=800" alt="Analytics template" width="100%" /></a>
-
-**Agent-Native Amplitude, Mixpanel**
-
-Connect any data source, prompt for any chart. Build reusable dashboards, not throwaway Q&A.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-**Clips**
-
-<a href="https://agent-native.com/templates/clips"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F7366585df5a545e697e254bb0138182d?format=webp&width=800" alt="Clips template" width="100%" /></a>
-
-**Agent-Native Loom**
-
-Record your screen with auto-transcripts, shareable links, and an agent that summarizes, captions, and edits clips on demand.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Design**
-
-<a href="https://agent-native.com/templates/design"><img src="https://cdn.builder.io/api/v1/image/assets%2F348da13fcd8b414c87de9066196f7266%2F961bedb713a94463b834c1f2f4643bcf?format=webp&width=800" alt="Design template" width="100%" /></a>
-
-**Agent-Native Figma, Canva**
-
-Create and edit visual designs by prompt or by hand, with the agent as your co-designer.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**Dispatch**
-
-<a href="https://agent-native.com/templates/dispatch"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F104b3ad8d1dc461aa33ab9bff37a4482?format=webp&width=800" alt="Dispatch template" width="100%" /></a>
-
-**Mission control for agent-native apps**
-
-Message, manage, and delegate to agents from Slack, Telegram, or the web, with routing, memory, and approvals built in.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-**Forms**
-
-<a href="https://agent-native.com/templates/forms"><img src="https://cdn.builder.io/api/v1/image/assets%2FYJIGb4i01jvw0SRdL5Bt%2F190c3fabd51f4c1bba5aa4e091ad4e9b?format=webp&width=800" alt="Forms template" width="100%" /></a>
-
-**Agent-Native Typeform**
-
-Generate forms from a prompt, branch logic with the agent, and own every response in your own database.
-
-</td>
-<td width="33%" align="center" valign="top"></td>
-<td width="33%" align="center" valign="top"></td>
-</tr>
-</table>
-
-Every template is a complete cloneable SaaS — fork it, customize it with the agent, own it. Try them with example data before connecting your own sources.
+| App | Purpose | Template |
+|-----|---------|----------|
+| **Dispatch** | Betty's mission control — central hub, inbox, and agent orchestrator | `dispatch` |
+| **Mail** | Email management with AI triage and smart replies | `mail` |
+| **Calendar** | Scheduling, Google Calendar sync, booking page | `calendar` |
+| **Content** | Notes, knowledge base, writing workspace | `content` |
+| **Voice** | Voice interface — Cartesia TTS + Whisper STT | `voice` |
+| **Forms** | Intake forms and structured data collection | `forms` |
 
 ## Quick Start
 
+### Prerequisites
+- Node.js 22+ (`nvm use` will pick the right version)
+- pnpm 10+
+- An Anthropic API key → [console.anthropic.com](https://console.anthropic.com)
+
+### Setup
+
 ```bash
-npx @agent-native/core create my-platform
-cd my-platform
+git clone https://github.com/callizeebot-svg/AI-OS.git
+cd AI-OS
+cp .env.example .env
+# Fill in your API keys in .env — ANTHROPIC_API_KEY is the minimum
 pnpm install
 pnpm dev
 ```
 
-The CLI shows a multi-select picker so you can include as many templates as you want in one workspace. Pick Mail + Calendar + Forms and you get all three apps wired up and sharing auth in one go. Or browse the **[template gallery](https://agent-native.com/templates)** for live demos.
-
-Want a single app, no monorepo? Use `--standalone`:
+### Add a new app
 
 ```bash
-npx @agent-native/core create my-app --standalone --template mail
+pnpm exec agent-native create <app-name> --template=<template>
 ```
 
-## Workspaces (Monorepo)
+Available templates: `dispatch`, `mail`, `calendar`, `content`, `voice`, `forms`, `analytics`, `slides`, `clips`, `design`, `videos`, `meeting-notes`, `images`, `calls`
 
-A workspace is the default shape of an agent-native project. Every app sits under `apps/`, and `packages/shared/` is available for the small amount of code, instructions, skills, or branding that should truly apply to every app.
-
-```
-my-platform/
-├── package.json                   # declares `agent-native.workspaceCore`
-├── pnpm-workspace.yaml
-├── .env                           # shared secrets: ANTHROPIC_API_KEY, BUILDER_PRIVATE_KEY, A2A_SECRET, ...
-├── packages/
-│   └── shared/                    # optional shared custom code
-└── apps/
-    ├── mail/
-    ├── calendar/
-    └── forms/
-```
-
-Add another app later:
+### Develop a single app
 
 ```bash
-npx @agent-native/core add-app notes --template content
+pnpm --filter dispatch dev
+pnpm --filter mail dev
 ```
 
-Deploy every app behind one origin:
+### Deploy all apps behind one origin
 
 ```bash
 agent-native deploy
-# https://your-agents.com/mail/*       → mail
-# https://your-agents.com/calendar/*   → calendar
-# https://your-agents.com/forms/*      → forms
+# https://your-domain.com/mail/*       → mail
+# https://your-domain.com/calendar/*   → calendar
+# https://your-domain.com/dispatch/*   → dispatch
 ```
 
-Same-origin deploy means a **shared login session** across every app and **zero-config cross-app A2A** — tag `@mail` from the calendar's agent chat and it just works (no JWT signing, no CORS). Full details at **[agent-native.com/docs/multi-app-workspace](https://agent-native.com/docs/multi-app-workspace)**.
+Same-origin deploy = shared login session + zero-config A2A between apps.
+
+## Architecture
+
+Every app is agent-native:
+
+- **UI + Agent are equal citizens** — same database, same state, always in sync
+- **Context-aware** — the agent knows what you're looking at; select text, hit Cmd+I, tell Betty what to do
+- **SQL-backed memory** — per-user workspace with durable, customizable storage
+- **A2A protocol** — apps discover and delegate to each other automatically
+- **Self-improving** — Betty can add features, fix bugs, and refine the UI over time
+
+## Project Structure
+
+```
+AI-OS/
+├── .env                           # Shared secrets (ANTHROPIC_API_KEY, etc.)
+├── packages/
+│   ├── core/                      # Agent-Native core framework
+│   ├── dispatch/                  # Dispatch shared library
+│   ├── shared/                    # Betty-specific shared code + context
+│   └── ...
+├── templates/                     # Source templates for all apps
+│   ├── dispatch/                  # Mission control template
+│   ├── mail/                      # Email template
+│   ├── calendar/                  # Calendar template
+│   ├── content/                   # Notes/docs template
+│   ├── voice/                     # Voice template
+│   ├── forms/                     # Forms template
+│   └── ...
+└── apps/                          # Your workspace apps (created by `agent-native create`)
+    ├── dispatch/
+    ├── mail/
+    └── ...
+```
 
 ## The Best of Both Worlds
 
-|                   | SaaS Tools         | Raw AI Agents           | Internal Tools             | Agent-Native            |
-| ----------------- | ------------------ | ----------------------- | -------------------------- | ----------------------- |
-| **UI**            | Polished but rigid | None                    | Mixed quality              | Full UI, fork & go      |
-| **AI**            | Bolted on          | Powerful                | Shallowly connected        | Agent-first, integrated |
-| **Customization** | Can't              | Instructions and skills | Full, but high maintenance | Agent modifies the app  |
-| **Ownership**     | Rented             | Somewhat yours          | You own the code           | You own the code        |
+|                   | SaaS Tools         | Raw AI Agents       | AI-OS (Agent-Native)    |
+| ----------------- | ------------------ | ------------------- | ----------------------- |
+| **UI**            | Polished but rigid | None                | Full UI, fork & own it  |
+| **AI**            | Bolted on          | Powerful            | Agent-first, integrated |
+| **Customization** | Can't              | Instructions/skills | Agent modifies the app  |
+| **Ownership**     | Rented             | Somewhat yours      | You own the code        |
 
-## Community
+## Community & Docs
 
-Join the **[Discord](https://discord.gg/qm82StQ2NC)** to ask questions, share what you're building, and get help.
-
-## Docs
-
-Full documentation at **[agent-native.com](https://agent-native.com)**.
+- [Agent-Native Discord](https://discord.gg/qm82StQ2NC)
+- [agent-native.com docs](https://agent-native.com)
 
 ## License
 

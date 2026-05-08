@@ -1,0 +1,21 @@
+{
+  "name": "mail",
+  "displayName": "Betty — Mail",
+  "private": true,
+  "type": "module",
+  "agent-native": {
+    "template": "mail",
+    "mountPath": "/mail"
+  },
+  "scripts": {
+    "dev": "agent-native dev",
+    "build": "agent-native build",
+    "start": "agent-native start",
+    "typecheck": "agent-native typecheck",
+    "action": "agent-native action"
+  },
+  "dependencies": {
+    "@agent-native/core": "workspace:*",
+    "@ai-os/shared": "workspace:*"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "forms",
+  "displayName": "Betty — Forms",
+  "private": true,
+  "type": "module",
+  "agent-native": {
+    "template": "forms",
+    "mountPath": "/forms"
+  },
+  "scripts": {
+    "dev": "agent-native dev",
+    "build": "agent-native build",
+    "start": "agent-native start",
+    "typecheck": "agent-native typecheck",
+    "action": "agent-native action"
+  },
+  "dependencies": {
+    "@agent-native/core": "workspace:*",
+    "@ai-os/shared": "workspace:*"
+  }
+}

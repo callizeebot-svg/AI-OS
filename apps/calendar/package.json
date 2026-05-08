@@ -1,0 +1,21 @@
+{
+  "name": "calendar",
+  "displayName": "Betty — Calendar",
+  "private": true,
+  "type": "module",
+  "agent-native": {
+    "template": "calendar",
+    "mountPath": "/calendar"
+  },
+  "scripts": {
+    "dev": "agent-native dev",
+    "build": "agent-native build",
+    "start": "agent-native start",
+    "typecheck": "agent-native typecheck",
+    "action": "agent-native action"
+  },
+  "dependencies": {
+    "@agent-native/core": "workspace:*",
+    "@ai-os/shared": "workspace:*"
+  }
+}

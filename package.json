@@ -1,15 +1,15 @@
 {
-  "name": "agentnative",
+  "name": "ai-os",
   "private": true,
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/BuilderIO/agent-native"
+    "url": "https://github.com/callizeebot-svg/AI-OS"
   },
   "bugs": {
-    "url": "https://github.com/BuilderIO/agent-native/issues"
+    "url": "https://github.com/callizeebot-svg/AI-OS/issues"
   },
-  "homepage": "https://github.com/BuilderIO/agent-native#readme",
+  "homepage": "https://github.com/callizeebot-svg/AI-OS#readme",
   "packageManager": "pnpm@10.29.1",
   "scripts": {
     "postinstall": "pnpm --filter @agent-native/core build && pnpm --filter @agent-native/pinpoint build && pnpm --filter @agent-native/scheduling build && pnpm --filter @agent-native/dispatch build",
